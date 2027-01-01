@@ -11,4 +11,15 @@ This section lists code and data taken or adapted from other works, with the
 notice each one requires. An entry is added in the same commit that imports
 the corresponding code.
 
-(none yet)
+1. src/math/erf/cody_1969.rs
+
+   Rust port of `s_erf.c` from fdlibm (coefficients and algorithm).
+
+   ====================================================
+   Copyright (C) 1993 by Sun Microsystems, Inc. All rights reserved.
+
+   Developed at SunPro, a Sun Microsystems, Inc. business.
+   Permission to use, copy, modify, and distribute this
+   software is freely granted, provided that this notice
+   is preserved.
+   ====================================================
