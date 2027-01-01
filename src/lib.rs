@@ -5,6 +5,7 @@
 
 #![forbid(unsafe_code)]
 
+pub mod basis;
 pub mod constants;
 pub mod error;
 pub mod math;

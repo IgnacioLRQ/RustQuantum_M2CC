@@ -6,7 +6,8 @@ basis.
 
 ## Status
 
-Early assembly. The repository currently holds only the project skeleton.
+Early assembly. So far the repository holds the physical constants, the
+maths helpers, the molecular geometry types and the STO-3G basis set.
 Modules are added one at a time, each after its code, tests and provenance
 have been reviewed:
 
