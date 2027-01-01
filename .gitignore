@@ -1,0 +1,32 @@
+# Build output
+/target/
+
+# Credentials and local configuration
+.env
+.env.*
+*.token
+qiskit-ibm.json
+
+# Assistant and editor state
+.claude/
+.vscode/
+.idea/
+
+# Review material and third-party papers: never published
+/Shit or Ship/
+*.pdf
+
+# Run logs and scratch output
+*.log
+/tmp/
+/scratch/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# OS
+Thumbs.db
+.DS_Store

@@ -1,0 +1,24 @@
+[package]
+name         = "rustquantum_m2cc"
+version      = "0.0.1"
+edition      = "2024"
+rust-version = "1.94"
+description  = "Molecule-to-circuit pipeline in pure Rust: integrals, Hartree-Fock, qubit Hamiltonians and ADAPT-VQE for small molecules."
+license      = "MIT OR Apache-2.0"
+readme       = "README.md"
+keywords     = ["quantum-chemistry", "vqe", "hartree-fock", "quantum-computing"]
+categories   = ["science", "simulation"]
+publish      = false
+
+[lib]
+name = "rustquantum_m2cc"
+path = "src/lib.rs"
+
+# Dependencies are added together with the module that needs them, so that
+# every entry here has been through the licence check in `deny.toml`.
+[dependencies]
+
+[dev-dependencies]
+
+[profile.release]
+lto = "thin"
