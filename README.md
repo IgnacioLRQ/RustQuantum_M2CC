@@ -7,7 +7,8 @@ basis.
 ## Status
 
 Early assembly. So far the repository holds the physical constants, the
-maths helpers, the molecular geometry types and the STO-3G basis set.
+maths helpers, the molecular geometry types, the STO-3G basis set and the
+one- and two-electron integrals over Gaussian functions.
 Modules are added one at a time, each after its code, tests and provenance
 have been reviewed:
 
