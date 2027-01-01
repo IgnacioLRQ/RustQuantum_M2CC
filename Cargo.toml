@@ -17,8 +17,12 @@ path = "src/lib.rs"
 # Dependencies are added together with the module that needs them, so that
 # every entry here has been through the licence check in `deny.toml`.
 [dependencies]
+thiserror = "2"
 
 [dev-dependencies]
+approx = "0.5"
+# Independent reference for the special functions in `math`.
+libm = "0.2"
 
 [profile.release]
 lto = "thin"

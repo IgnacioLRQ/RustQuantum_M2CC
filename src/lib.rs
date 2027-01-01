@@ -1,7 +1,14 @@
 //! Molecule-to-circuit pipeline in pure Rust.
 //!
-//! The crate is being assembled module by module. Nothing is exported yet:
-//! each module is added only after its code, tests and provenance have been
-//! reviewed.
+//! The crate is being assembled module by module: each module is added only
+//! after its code, tests and provenance have been reviewed.
 
 #![forbid(unsafe_code)]
+
+pub mod constants;
+pub mod error;
+pub mod math;
+pub mod molecule;
+pub mod types;
+
+pub use error::QuantumError;
